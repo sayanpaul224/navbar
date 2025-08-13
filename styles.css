@@ -1,0 +1,79 @@
+:root{
+    --nav-clr: #000000;
+    --font-clr: #ffffff;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    font-family: "Poppins", sans-serif;
+}
+
+
+
+.navbar{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: var(--nav-clr);
+    padding: 25px 25px;
+}
+
+ul li{
+    list-style: none;
+    display: inline;
+    padding: 30px;
+}
+
+ul li a{
+    color: var(--font-clr);
+    text-decoration: none;
+}
+
+
+
+a:hover{
+    color: rgb(255, 179, 0);
+    cursor: pointer;
+}
+
+.login{
+    background-color: #4d4d4d;
+    margin-right: 35px;
+    border-radius: 10px;
+}
+
+.login:hover{
+    background-color: #1d1d1d;
+}
+
+.login:active{
+    
+    border-radius: 50%;
+}
+
+.login.circle {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background-image: url('PFP.webp' ); /* Replace with your image path */
+    background-size: cover;
+    background-position: center;
+    color: transparent;
+  }
+
+.logbtn{
+    color: var(--font-clr);
+    padding: 8px 8px;
+    cursor: pointer;
+    margin: 2px 8px;
+}
+
+.logbtn.rem{
+    color: transparent;
+}
+
+.logbtn:hover{
+    color: rgb(255, 179, 0);
+}
+
